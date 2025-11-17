@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог двигателей - Mercedes Mechanisms</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Fallback background to ensure dark gradient */
+        body {
+            background: linear-gradient(135deg, #0d1b2a, #415a77);
+            color: #e0e1dd;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-gradient text-light p-4 shadow">
+        <div class="d-flex align-items-center">
+            <a href="index.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfjSjG6fODtkXCK5V73aCe8e1HFM4_xiJpgw&s" alt="Mercsedes Mechanisms Logo" title="Mercedes Mechanisms" class="logo me-3">
+            </a>
+            <div class="header-text">
+                <h1 class="display-4 text-uppercase">Mercedes Mechanisms</h1>
+                <p class="lead">Инновации в движении</p>
+                <p class="header-subtext fst-italic">Создано для совершенства</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg bg-gradient shadow">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="catalog.html">Каталог</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Модели.html">Модели</a></li>
+                    <li class="nav-item"><a class="nav-link" href="best-models.html">Лучшие модели</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-12">
+                <a href="index.html" class="btn btn-primary mb-3">Вернуться на главную</a>
+                <h2 class="display-5">Каталог двигателей</h2>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12">
+                <h3>Категории</h3>
+                <ul class="list-unstyled d-flex flex-wrap">
+                    <li class="me-3"><a href="#benz" class="text-light">Бензиновые</a></li>
+                    <li class="me-3"><a href="#diesel" class="text-light">Дизельные</a></li>
+                    <li class="me-3"><a href="#hybrid" class="text-light">Гибридные</a></li>
+                    <li class="me-3"><a href="#legendary" class="text-light">Легендарные</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row mt-5" id="benz">
+            <div class="col-12">
+                <h3>Бензиновые двигатели</h3>
+            </div>
+            <div class="col-md-6">
+                <div class="card bg-dark text-light shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">M278 V8</h5>
+                        <table class="table table-dark">
+                            <tr><th>Характеристика</th><th>Значение</th></tr>
+                            <tr><td>Мощность</td><td>435 л.с.</td></tr>
+                            <tr><td>Объем</td><td>4.7 л</td></tr>
+                            <tr><td>Крутящий момент</td><td>700 Нм</td></tr>
+                        </table>
+                        <p class="card-text">Мощный 4.7-литровый V8 с двойным турбонаддувом, используемый в моделях S-Class, GLS и AMG. Обеспечивает плавную работу и высокую производительность.</p>
+                        <p><strong>Цена:</strong> от 3 000 000 руб.</p>
+                        <a href="#" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5" id="diesel">
+            <div class="col-12">
+                <h3>Дизельные двигатели</h3>
+            </div>
+            <div class="col-md-6">
+                <div class="card bg-dark text-light shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">OM654</h5>
+                        <table class="table table-dark">
+                            <tr><th>Характеристика</th><th>Значение</th></tr>
+                            <tr><td>Мощность</td><td>286 л.с.</td></tr>
+                            <tr><td>Объем</td><td>2.0 л</td></tr>
+                            <tr><td>Крутящий момент</td><td>600 Нм</td></tr>
+                        </table>
+                        <p class="card-text">Современный 2.0-литровый дизельный двигатель с технологией BlueTEC. Используется в моделях C-Class, E-Class и GLE.</p>
+                        <p><strong>Цена:</strong> от 2 500 000 руб.</p>
+                        <a href="#" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5" id="hybrid">
+            <div class="col-12">
+                <h3>Гибридные двигатели</h3>
+            </div>
+            <div class="col-md-6">
+                <div class="card bg-dark text-light shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">EQ Power</h5>
+                        <table class="table table-dark">
+                            <tr><th>Характеристика</th><th>Значение</th></tr>
+                            <tr><td>Мощность</td><td>367 л.с.</td></tr>
+                            <tr><td>Электрический запас хода</td><td>50 км</td></tr>
+                        </table>
+                        <p class="card-text">Гибридная система, сочетающая бензиновый двигатель и электромотор. Используется в моделях C-Class, E-Class и S-Class.</p>
+                        <p><strong>Цена:</strong> от 3 500 000 руб.</p>
+                        <a href="#" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5" id="legendary">
+            <div class="col-12">
+                <h3>Легендарные двигатели</h3>
+            </div>
+            <div class="col-md-6">
+                <div class="card bg-dark text-light shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">M156 V8</h5>
+                        <table class="table table-dark">
+                            <tr><th>Характеристика</th><th>Значение</th></tr>
+                            <tr><td>Мощность</td><td>507 л.с.</td></tr>
+                            <tr><td>Объем</td><td>6.2 л</td></tr>
+                            <tr><td>Крутящий момент</td><td>630 Нм</td></tr>
+                            <tr><td>Максимальные обороты</td><td>7200 об/мин</td></tr>
+                        </table>
+                        <p class="card-text">Легендарный атмосферный V8, использовавшийся в моделях C63 AMG и SLS AMG. Известен своим уникальным звуком.</p>
+                        <p><strong>Цена:</strong> от 5 500 000 руб.</p>
+                        <a href="#" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gradient text-light p-4 text-center shadow">
+        <p>© 2025 Mersedes Mechanisms. Все права защищены.</p>
+        <div class="sitemap mt-3">
+            <h5>Карта сайта</h5>
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center">
+                <li class="mx-3"><a href="index.html" class="text-light">Главная</a></li>
+                <li class="mx-3"><a href="catalog.html" class="text-light">Каталог</a></li>
+                <li class="mx-3"><a href="Модели.html" class="text-light">Модели</a></li>
+                <li class="mx-3"><a href="contacts.html" class="text-light">Контакты</a></li>
+                <li class="mx-3"><a href="best-models.html" class="text-light">Лучшие модели</a></li>
+            </ul>
+        </div>
+        <p class="mt-3">
+            <a href="https://www.mercedes-benz.com" class="text-light">Официальный сайт</a> |
+            Email: <a href="mailto:info@mercedes-mechanisms.ru" class="text-light">info@mercedes-mechanisms.ru</a> |
+            <a href="https://vk.com/mercedesmechanisms" class="text-light">Группа ВКонтакте</a>
+        </p>
+    </footer>
+</body>
+</html>
